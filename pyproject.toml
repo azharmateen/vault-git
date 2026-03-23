@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vault-git"
+version = "0.1.0"
+description = "Mirror GitHub repos locally with end-to-end encryption"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1",
+    "cryptography>=41.0",
+    "rich>=13.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+vault-git = "vault_git.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/youruser/vault-git"
+
+[tool.setuptools.packages.find]
+include = ["vault_git*"]
