@@ -1,5 +1,8 @@
 # vault-git
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 **Mirror GitHub repos locally with end-to-end encryption.**
 
 Clone any Git repository into an encrypted local vault. Every file is encrypted with AES-256-GCM using a passphrase-derived key. Browse, search, and export repos without ever storing plaintext on disk. Includes a privacy auditor that scans repos for telemetry, analytics, and tracking code.
